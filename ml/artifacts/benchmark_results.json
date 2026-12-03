@@ -1,0 +1,40 @@
+{
+  "measured_at": "2026-12-03T18:11:28.478377+00:00",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.13",
+    "cpu_count_logical": 16,
+    "total_ram_gb": 15.69,
+    "database": "SQLite file-backed (single-process API+Eager pipeline benchmark)"
+  },
+  "sequential": {
+    "requests": 120,
+    "total_time_s": 6.191,
+    "throughput_rps": 19.38,
+    "projected_daily_capacity_single_process": 1674432,
+    "avg_latency_ms": 51.589,
+    "p50_latency_ms": 46.258,
+    "p95_latency_ms": 83.197,
+    "p99_latency_ms": 109.498
+  },
+  "batch_50_items": {
+    "items": 50,
+    "total_queue_processing_ms": 1802.14,
+    "per_item_ms": 36.043
+  },
+  "concurrent": {
+    "requests": 80,
+    "concurrency_threads": 8,
+    "total_time_s": 6.343,
+    "throughput_rps": 12.61,
+    "avg_latency_ms": 578.343,
+    "p50_latency_ms": 335.741,
+    "p95_latency_ms": 2178.416,
+    "p99_latency_ms": 2736.026
+  },
+  "memory": {
+    "rss_before_mb": 97.53,
+    "rss_after_mb": 182.0,
+    "rss_delta_mb": 84.47
+  }
+}

@@ -1,0 +1,5 @@
+# Optional heavy dependencies for local Whisper STT and Hugging Face Transformers
+# Install only if ENABLE_WHISPER=true or ENABLE_HF_TRANSFORMERS=true
+transformers==4.47.1
+torch==2.5.1
+openai-whisper==20240930
